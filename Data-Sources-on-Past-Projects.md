@@ -13,5 +13,5 @@ Where to find existing data on past broadband projects
   * Washington
     * CERB
     * Data.wa.gov
- * Maine
-    * Broadband Authority grants
+   * Maine
+     * Broadband Authority grants
