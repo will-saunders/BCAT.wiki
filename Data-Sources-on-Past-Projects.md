@@ -7,11 +7,11 @@ Where to find existing data on past broadband projects
   * USAC
 
 * Catalogs of programs
- * NTIA Broadband USA
+  * NTIA Broadband USA
 
 * State stuff
- * Washington
-  * CERB
-  * Data.wa.gov
+  * Washington
+    * CERB
+    * Data.wa.gov
  * Maine
-  * Broadband Authority grants
+    * Broadband Authority grants
